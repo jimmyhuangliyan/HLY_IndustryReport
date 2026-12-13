@@ -130,3 +130,7 @@ td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
 @media (min-width:900px){.grid2{grid-template-columns:1fr 1fr}}
 hr{border:0;border-top:2px solid var(--line);margin:28px 0}
 .lc .ctitle{font-weight:900;margin-bottom:8px}
+
+.cl{display:none}
+td.tone-danger{color:var(--neg);font-weight:700}
+td.tone-success{color:#0f766e;font-weight:700}
