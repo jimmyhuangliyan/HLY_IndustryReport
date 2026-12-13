@@ -119,3 +119,14 @@ td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
 .issue p{margin:0;font-size:18px;line-height:1.7}
 .lead{font-size:20px;color:#243447}
 @media print{.mast,.toc{display:none}body{font-size:12pt}}
+
+.caption{font-size:16px;color:var(--muted);margin:-4px 0 14px;word-break:break-word}
+.bmeta{display:block;font-size:15px;color:var(--muted);font-weight:400}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:22px 0}
+.metric{background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--navy);border-radius:10px;padding:14px 16px}
+.metric.tone-danger{border-top-color:var(--neg)}.metric.tone-warning{border-top-color:var(--tkb)}.metric.tone-success{border-top-color:#0f766e}
+.mv{font-size:30px;font-weight:900;color:var(--navy);line-height:1.2}.ml{font-size:18px;font-weight:700}.md{font-size:16px;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:1fr;gap:18px}
+@media (min-width:900px){.grid2{grid-template-columns:1fr 1fr}}
+hr{border:0;border-top:2px solid var(--line);margin:28px 0}
+.lc .ctitle{font-weight:900;margin-bottom:8px}
